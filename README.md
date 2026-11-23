@@ -1,71 +1,83 @@
-<!-- BANNER -->
+# KAUÃ PEREIRA | Developer & Entrepreneur
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=200&section=header&text=Kauã%20Pereira&fontSize=40&fontColor=ffffff&animation=fadeIn"/>
-</p>
+<div align="center">
 
-<h1 align="center">Desenvolvedor em formação</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123B68,100:1677C8&height=200&section=header&text=KAU%C3%83%20PEREIRA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20AI%20Builder%20%7C%20Entrepreneur&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<p align="center">
-💻 Focado na progamação• 🚀 Em busca de evoluir • 🇧🇷 Brasil
-</p>
+### Desenvolvedor | Empreendedor | Fundador da COBALTO COMPANY
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=22&center=true&vCenter=true&width=500&lines=Desenvolvedor+Web;Estudando+JavaScript;Criando+projetos+reais;Evolução+constante" />
-</p>
+Construindo soluções digitais, desenvolvendo agentes de inteligência artificial e transformando ideias em tecnologia.
 
----
+[![Website](https://img.shields.io/badge/COBALTO%20COMPANY-Visit%20Website-123B68?style=for-the-badge&logo=vercel&logoColor=white)](https://cobalto-company.vercel.app)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511997016167)
 
-### 🧠 Sobre mim
-
-* 📚 Estudando progamaçao full stack 
-* 🎯 Buscando crescer a cada dia 
-* ⚡ Evolução contínua com disciplina e consistência
-
----
-
-### 🛠️ Tecnologias
-
-<div style="display: inline_block"><br>
-  <img align="center" alt="HTML" height="35" width="45"
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="35" width="45"
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="JS" height="35" width="45"
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
 </div>
 
 ---
 
-### 🚀 Projetos
+## Sobre mim
 
-<p align="left">
-🔗 https://projeto-carrinho-de-pipoca-2026.vercel.app
-</p>
+Sou desenvolvedor e empreendedor, fundador da **COBALTO COMPANY**, uma empresa de tecnologia dedicada à criação de soluções digitais e inteligentes.
+
+Tenho interesse em desenvolvimento de software, inteligência artificial e automação de processos empresariais.
+
+Meu objetivo é desenvolver tecnologia que resolva problemas reais e gere resultados.
+
+## Tecnologias e especialidades
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,java,git,github,vscode&theme=dark" />
+
+</div>
+
+<div align="center">
+
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![AI](https://img.shields.io/badge/AI%20Agents-123B68?style=flat-square&logo=openai&logoColor=white)
+
+</div>
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kauan1376974&show_icons=true&theme=tokyonight&hide_border=true&bg_color=071426&title_color=3B82F6&icon_color=60A5FA&text_color=FFFFFF" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kauan1376974&layout=compact&theme=tokyonight&hide_border=true&bg_color=071426&title_color=3B82F6&text_color=FFFFFF" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kauan1376974&theme=tokyonight&hide_border=true&background=071426&ring=3B82F6&fire=60A5FA&currStreakLabel=FFFFFF" width="70%"/>
+
+</div>
+
+## COBALTO COMPANY
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=071426&height=100&text=COBALTO%20COMPANY&fontSize=30&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
+
+**Technology. Innovation. Results.**
+
+Criação de sites • Desenvolvimento de sistemas • Agentes de IA • Automações empresariais.
+
+[![Acessar site](https://img.shields.io/badge/ACESSAR%20SITE-123B68?style=for-the-badge&logo=vercel&logoColor=white)](https://cobalto-company.vercel.app)
+
+[![WhatsApp](https://img.shields.io/badge/FALE%20COMIGO-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511997016167)
+
+</div>
 
 ---
 
-### 📊 Estatísticas
+<div align="center">
 
-<p align="center">
-  <!-- Commits (streak - já testado e funcionando pra você) -->
-  <img height="150em" src="https://github-readme-streak-stats.herokuapp.com/?user=kauan1376974&theme=tokyonight&hide_border=true"/>
-</p>
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123B68,100:1677C8&height=100&section=footer" width="100%"/>
 
-### 📫 Contato
+*Construindo o futuro através da tecnologia.*
 
-<p align="center">
-  <a<a href="https://wa.me/5511997016167?text=ola%20tudo%20bem%20,%20como%20posso%20te%20ajudar%20%3F">
-    <img src="https://img.shields.io/badge/WhatsApp-Contato-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-  </a>
-</p>
+</div>
 
-<!-- FOOTER -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=120&section=footer"/>
-</p>
 
 
 
