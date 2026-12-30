@@ -62,7 +62,7 @@ Meu objetivo é desenvolver tecnologia que resolva problemas reais e gere result
 
 Criação de sites • Desenvolvimento de sistemas • Agentes de IA • Automações empresariais.
 
-[![Acessar site](https://img.shields.io/badge/ACESSAR%20SITE-123B68?style=for-the-badge&logo=vercel&logoColor=white)](https://cobalto-company.vercel.app)
+[![Acessar site](https://img.shields.io/badge/ACESSAR%20SITE-123B68?style=for-the-badge&logo=vercel&logoColor=white)](https://cobalto-company-site.vercel.app)
 
 [![WhatsApp](https://img.shields.io/badge/FALE%20COMIGO-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511997016167)
 
